@@ -6,7 +6,7 @@ I'm a **Software Engineer** with 7+ years of experience in backend development, 
 ---
 
 ## 🧠 About Me  
-- 💼 Currently working as a Lead Product Engineer at Harman International.
+- 💼 Currently working as a Senior Associate at JPMorganChase.
 - ⚙️ Skilled in **Python, Django, FastAPI, React, AWS, PostgreSQL, and Docker**
 - 🌱 Exploring **LLMs and Machine Learning applications**
 - 📍 Based in **Srikalahasti, Andhra Pradesh, India**
