@@ -1,75 +1,30 @@
-# 👋 Hi, I'm Manoj Kumar Kothuru
+## Hi, I'm Manoj
 
-Welcome to my GitHub profile!  
-I'm a **Software Engineer III (Senior Associate) at JPMorganChase** in Bengaluru, with **8 years of experience** across banking technology, product engineering, and IT platforms. I build backend services, data pipelines, APIs, monitoring tools, and analytics dashboards.
+I'm a software engineer in Bengaluru. I joined JPMorganChase in February 2026 as a Software Engineer III, where I work on Java backend services and Databricks pipelines in Python and PySpark.
 
----
+Before that I spent about seven years at Harman and Wipro. At Wipro I started out building monitoring tools and dashboards for a bank's IT operations team. At Harman I worked on a service request platform and an analytics engine, and ended up leading a small team. That part of Harman moved to Wipro in late 2025, and a few months later I moved to JPMorganChase.
 
-## 🧠 About Me
-- 💼 Software Engineer III at **JPMorganChase** (Feb 2026 to now), building Java backend services and Databricks pipelines in Python and PySpark
-- 🚀 Before that, 7 years at **Harman** and **Wipro**, most recently as a Lead Product Engineer
-- ⚙️ Skilled in **Python, Java, FastAPI, Django, React, Node.js, PostgreSQL, Redis, Databricks, Snowflake, Docker, and AWS**
-- 🌱 Exploring **LLMs and Machine Learning applications**
-- 📍 Based in **Bengaluru, India**
-- 💬 I love discussing system design, problem-solving, and automation
-- 🏏 Cricket and cinema enthusiast, often merging code with creativity
+Most of what I've built over the years has been in Python (FastAPI, Django, Flask), with React and Node on the frontend side, and PostgreSQL and Redis underneath. These days it's more Java and Spark. I've also been reading about LLMs and trying small things with them on the side.
 
----
+Outside work it's mostly cricket and movies.
 
-## 💼 Experience
+### Stuff I've worked with
 
-**JPMorganChase** · Software Engineer III (Senior Associate) · *Feb 2026 to now* · Bengaluru
-- Build and maintain Java backend services for internal platforms
-- Develop data pipelines on Databricks with Python and PySpark to ingest, transform, and validate large datasets
-- Write Python tooling to automate data workflows and operational tasks
+- Python, FastAPI, Django, Flask, Pandas, PyTest
+- Java
+- Databricks, PySpark, Snowflake, Power BI
+- JavaScript, TypeScript, React, Node.js, Express, Next.js
+- PostgreSQL, Redis, MySQL, MongoDB
+- Docker, Kubernetes, GitHub Actions, Jenkins, Terraform, AWS, Azure, ELK
 
-**Harman, then Wipro** · Lead Product Engineer · *Nov 2021 to Feb 2026* · Bengaluru  
-<sub>Promoted from Senior Engineer → Senior Analyst → Lead Product Engineer. Moved to Wipro in Dec 2025 when Wipro acquired Harman's DTS business.</sub>
-- Architected a microservices platform handling **10,000+ daily requests at 99.9% uptime** (FastAPI, Node.js)
-- Led a team of 7 developers; GitHub Actions CI/CD cut deployment time by **60%**
-- Event-driven processing with Redis pub/sub handling **1M+ events daily**; query and cache tuning cut response times by **65%**
-- Built a real-time analytics engine on Snowflake with Python and React, serving **1,000+ concurrent users**
+### Resume
 
-**Wipro** · Application Developer · *Aug 2018 to Oct 2021* · Chennai and Bengaluru
-- Built a Python/Django monitoring platform processing metrics from **1,000+ VDI instances**
-- Built a React/Redux real-time dashboard with Express.js and WebSocket APIs for 500+ concurrent users
-- Developed Flask and Django REST APIs handling **1M+ daily requests**, with OAuth2 and role-based access control
+My resume is here: https://manu2501.github.io/personal-resume/
 
----
+I built it as a metro map of my career. Each skill is a line and each job is a station, and you can save it as a PDF.
 
-## 🛠️ Tech Stack
+### Contact
 
-| Area | Tools |
-| --- | --- |
-| **Python** | Python, FastAPI, Django REST Framework, Flask, Pandas, NumPy, PyTest |
-| **Java** | Java backend services |
-| **Data platforms** | Databricks, PySpark, Snowflake, Power BI |
-| **Web** | JavaScript, TypeScript, React, Redux, Node.js, Express, Next.js, Jest |
-| **Databases** | SQL, PostgreSQL, Redis, MySQL, MongoDB |
-| **Delivery and cloud** | Docker, Kubernetes, GitHub Actions, Jenkins, Terraform, AWS, Azure, ELK, Shell, PowerShell, Go |
+Email is the best way to reach me: manoj2rox@gmail.com
 
----
-
-## 🏆 Achievements & Certifications
-- 🥇 Pragati Award (three times) and the "Made a Difference" award at Wipro
-- 💻 TCS CodeVita national qualifier
-- 🎓 B.Tech in Computer Science and Engineering, Siddhartha Institute of Science and Technology (JNTUA), 2014 to 2018
-- 📚 Udemy: Docker and DevOps (2025), Go Programming Language (2025), Python for Data Science and ML, The Complete SQL Bootcamp
-
----
-
-## 🌍 Let's Collaborate
-I'm always open to connecting about new projects, tech communities, or meaningful causes, especially in Python, data engineering, DevOps, or ML. If you're working on something exciting or want feedback, drop me a line!
-
----
-
-## 📜 Resume
-My resume is an interactive career map: each skill is a coloured line and each job is a station. It also saves as a clean two-page PDF.  
-[**View My Resume**](https://manu2501.github.io/personal-resume/)
-
----
-
-## 🔗 Connect With Me
-- 📧 Email: [manoj2rox@gmail.com](mailto:manoj2rox@gmail.com)
-- 🔗 LinkedIn: [linkedin.com/in/manoj2rox](https://linkedin.com/in/manoj2rox)
-- 💻 GitHub: [github.com/manu2501](https://github.com/manu2501)
+I'm also on [LinkedIn](https://linkedin.com/in/manoj2rox).
